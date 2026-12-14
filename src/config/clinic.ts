@@ -294,7 +294,7 @@ export const clinicConfig: ClinicConfig = {
     "Transparent Treatment Plans with Upfront Fee Estimates",
   ],
   doctorImage: {
-    src: "/images/doctor-placeholder.svg",
+    src: "/images/doctor-placeholder.jpg",
     alt: "Dr. Ananya Deshmukh — Chief Dental Surgeon at SmileCare Dental Clinic",
   },
   yearsOfExperience: "12+ Years",
@@ -360,7 +360,7 @@ export const clinicConfig: ClinicConfig = {
       "Transparent upfront pricing",
     ],
     image: {
-      src: "/images/hero-dental.svg",
+      src: "/images/hero-dental.jpg",
       alt: "Clean modern dental care illustration for SmileCare Dental Clinic",
     },
   },

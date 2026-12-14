@@ -10,7 +10,7 @@ interface RevealProps {
 
 /**
  * Lightweight IntersectionObserver reveal wrapper.
- * Automatically respects prefers-reduced-motion via CSS and JS check.
+ * Respects prefers-reduced-motion via CSS media query and skips observer setup.
  */
 export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
@@ -25,8 +25,8 @@ export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (prefersReduced || typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
+      const frame = window.requestAnimationFrame(() => setVisible(true));
+      return () => window.cancelAnimationFrame(frame);
     }
 
     const observer = new IntersectionObserver(
