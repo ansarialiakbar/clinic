@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" fill="none" role="img" aria-label="Doctor portrait placeholder">
+  <defs>
+    <linearGradient id="docBg" x1="0" y1="0" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="240" y1="310" x2="240" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="540" rx="28" fill="url(#docBg)"/>
+  <circle cx="392" cy="96" r="56" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="88" cy="430" r="72" fill="#99F6E4" fill-opacity="0.4"/>
+  <path d="M96 540C96 420 156 346 240 346C324 346 384 420 384 540H96Z" fill="url(#coat)"/>
+  <path d="M196 348L240 434L284 348" stroke="#CBD5E1" stroke-width="3" fill="#E0F2FE"/>
+  <path d="M210 356C202 394 202 438 220 462" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M270 356C278 394 278 438 260 462" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="260" cy="466" r="10" fill="#0284C7"/>
+  <circle cx="240" cy="242" r="72" fill="#FDE6D8"/>
+  <path d="M168 232C168 182 200 154 240 154C280 154 312 182 312 232C302 204 278 192 240 192C202 192 178 204 168 232Z" fill="#1E293B"/>
+  <circle cx="216" cy="244" r="5" fill="#1E293B"/>
+  <circle cx="264" cy="244" r="5" fill="#1E293B"/>
+  <path d="M220 272C228 282 252 282 260 272" stroke="#B45309" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="84" y="34" width="312" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.88"/>
+  <text x="240" y="57" text-anchor="middle" fill="#0F766E" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">REPLACE WITH DOCTOR PORTRAIT</text>
+</svg>
